@@ -1,0 +1,24 @@
+Port 22
+Protocol 2
+
+PermitRootLogin no
+
+PasswordAuthentication yes
+KbdInteractiveAuthentication yes
+UsePAM yes
+
+PubkeyAuthentication yes
+
+AllowUsers student
+
+X11Forwarding no
+AllowTcpForwarding no
+PermitTunnel no
+PermitEmptyPasswords no
+
+ClientAliveInterval 300
+ClientAliveCountMax 2
+
+LogLevel VERBOSE
+
+Subsystem sftp /usr/lib/openssh/sftp-server

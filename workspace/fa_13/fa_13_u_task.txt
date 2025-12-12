@@ -1,0 +1,8 @@
+[Wed Sep 14 10:15:01 2005] [error] [client 10.0.0.1] File does not exist
+[Thu Sep 15 11:20:11 2005] [error] [client 10.0.0.2] File does not exist
+[Fri Oct 21 09:02:45 2005] [error] [client 10.0.0.3] Permission denied
+[Mon Nov 07 22:45:33 2005] [error] [client 10.0.0.4] File does not exist
+[Wed Dec 14 18:01:12 2005] [error] [client 10.0.0.5] Script not found
+[Tue Jan 10 06:55:44 2006] [error] [client 10.0.0.6] File does not exist
+[Wed Feb 08 21:05:07 2006] [error] [client 10.0.0.7] File does not exist
+[Wed Mar 01 12:00:00 2006] [error] [client 10.0.0.8] Out of range

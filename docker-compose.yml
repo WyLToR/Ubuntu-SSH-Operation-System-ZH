@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  ssh-server:
+    build:
+      context: .
+      args:
+        USERNAME: student
+        UID: 1000
+        GID: 1000
+    container_name: ssh-server
+    ports:
+      - "2222:22"
+    volumes:
+      - ./workspace:/home/student/workspace
+    restart: unless-stopped
